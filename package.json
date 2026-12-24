@@ -1,0 +1,12 @@
+{
+  "name": "dsh-philtrace-lens",
+  "private": true,
+  "version": "0.3.0",
+  "description": "Explore individual uses of a word and send only a chosen evidence set to the local DeepSeek Harness host.",
+  "type": "module",
+  "main": "index.js",
+  "engines": { "node": ">=22.18.0" },
+  "files": ["index.js","bridge.js","start.mjs","PhilTrace-Lens.html","cordis.patch.yml"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "scripts":{"start":"node start.mjs","build":"node build.mjs","test":"node --test *.test.js"}
+}
